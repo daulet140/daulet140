@@ -3,6 +3,8 @@
 Backend developer focused on **Go**. I build REST microservices, messenger integrations
 (WhatsApp Cloud API, Telegram Bot API) and the admin panels around them on **Next.js / TypeScript**.
 
+Founder and backend developer of **[TourBox](https://tourbox.kz)**, a tour platform for travel agencies in Kazakhstan.
+
 [LinkedIn](https://www.linkedin.com/in/daulet-zhumdailov-307595169/)
 
 ## Tech stack
@@ -25,5 +27,5 @@ Backend developer focused on **Go**. I build REST microservices, messenger integ
 - **WhatsApp CRM**: operator panel for WhatsApp Business. Dialog queue and assignment,
   operator statuses and load balancing, message templates, keyword auto-replies,
   a visual WhatsApp Flow editor, real-time updates over WebSocket. Next.js 16, TypeScript.
-- **TourBox admin panel**: platform for TourBox Kazakhstan where travel agents manage tours and leads,
+- **[TourBox](https://tourbox.kz) admin panel**: platform for TourBox Kazakhstan where travel agents manage tours and leads,
   with a super-admin area for analytics and subscriptions and a public tour catalogue. Next.js, React 19, SWR.
